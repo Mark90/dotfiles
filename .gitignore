@@ -1,15 +1,30 @@
+# Mac
 *.DS_Store
 *.LSOverride
 Thumbs.db
+
+# Misc
 .bundle
-.vscode
 .vagrant
+.run
+
+# IDE
+.vscode
 .idea
+
+# Files
 mydata
 myscripts
+
+# Python
+venv*
+.codspeed
+
+# Config
+.claude
+settings.local.json
 .env_*
 .venv*
-venv*
-.run
-.codspeed
-settings.local.json
+
+# Git
+worktrees
