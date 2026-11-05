@@ -11,6 +11,7 @@ alias cp='cp -i'
 
 # Helpers
 alias charm='open -na "/Applications/PyCharm.app" --args "$@"'
+alias c='charm .'
 alias pcr='pre-commit run'
 alias ok=okteto
 
@@ -22,6 +23,9 @@ alias ok=okteto
 #alias gcam='git commit -am'
 #alias gl='git log --graph --pretty=format:"%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset" --abbrev-commit'
 
+alias gdn='gd --no-ext-diff'
+alias gdsn='gds --no-ext-diff'
+
 # Docker compose aliases
 alias dcu='docker compose up'
 alias dcd='docker compose down'
@@ -29,6 +33,11 @@ alias dcb='docker compose build'
 alias dcp='docker compose ps'
 alias dcr='docker compose run'
 alias dce='docker compose exec'
+
+# CD aliases
+alias wfo='cd ~/dev/surf/github/workfloworchestrator'
+alias so='cd ~/dev/surf/gitlab/orchestrator'
+alias prt='cd ~/dev/surf/gitlab/project-release-tool'
 
 whatami=${(%):-%N}
 ts "$whatami finished (sourced by $0)"
