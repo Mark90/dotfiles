@@ -161,11 +161,22 @@ ts Load fuzzy finder
 # Enable fuzzy finder
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
-whatami=${(%):-%N}
-ts "$whatami finished (sourced by $0)"
+ts compinit
 
 fpath+=~/.zfunc; autoload -Uz compinit; compinit
 
-# Load direnv
-eval "$(direnv hook zsh)"
+ts Load orbstack
+# Added by OrbStack: command-line tools and integration
+# This won't be added again if you remove it.
+source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 
+# Load direnv
+ts Setup direnv hook
+eval "$(direnv hook zsh)"
+export DIRENV_WARN_TIMEOUT="1m"
+
+# Bitwarden direnv lookup
+export BW_VERBOSE=1
+
+whatami=${(%):-%N}
+ts "$whatami finished (sourced by $0)"
