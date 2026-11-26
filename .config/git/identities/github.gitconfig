@@ -1,0 +1,11 @@
+[user]
+    name = Mark90
+    email = mark_moes@live.nl
+    signingkey = 31043C203CCBC0B986C5018093B59E2830AF66BD
+[gpg]
+	program = /opt/homebrew/bin/gpg
+	format = openpgp
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true

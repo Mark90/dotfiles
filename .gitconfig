@@ -1,46 +1,38 @@
+# No global identity; without this git guesses one from user and hostname.
 [user]
-	name = Mark90
-	email = mark_moes@live.nl
-  signingkey = 1334E4AE0130907A
+	useConfigOnly = true
 [core]
-  editor = vi
-  excludesfile = ~/.gitignore
-  autocrlf = input
+    editor = vi
+    excludesfile = ~/.gitignore
+    autocrlf = input
 [color]
-  branch = auto
-  diff = auto
-  interactive = auto
-  status = auto
+    branch = auto
+    diff = auto
+    interactive = auto
+    status = auto
 [init]
-  defaultBranch = main
+    defaultBranch = main
 [web]
-  browser = firefox
+    browser = firefox
 [credential]
-  helper = osxkeychain
+    helper = osxkeychain
 [push]
 	default = current
 	autoSetupRemote = true
 [merge]
-  tool = kdiff3
+    tool = kdiff3
 [difftool]
-  prompt = false
+    prompt = false
 [diff]
     external = difft
-[alias]
-  c = commit
-  ca = commit -a
-  cm = commit -m
-  cam = commit -am
-  d = diff
-  dc = diff --cached
-  l = log --graph --pretty=format:"%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset" --abbrev-commit
 [pull]
 	rebase = true
 [rerere]
-  enabled = true
-[gpg]
-	program = /opt/homebrew/bin/gpg
+    enabled = true
 [includeIf "gitdir:~/dev/surf/gitlab/"]
-  path = ~/dev/surf/gitlab/.gitconfig
-[includeIf "gitdir:~/dev/surf/2gitlab/"]
-  path = ~/dev/surf/gitlab/.gitconfig
+    path = ~/dev/surf/gitlab/.gitconfig
+    path = ~/.config/git/identities/gitlab_surf.gitconfig
+[includeIf "gitdir:~/dev/surf/github/"]
+    path = ~/.config/git/identities/github.gitconfig
+[includeIf "gitdir:~/dev/github/"]
+    path = ~/.config/git/identities/github.gitconfig
