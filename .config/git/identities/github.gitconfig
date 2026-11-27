@@ -1,7 +1,7 @@
 [user]
     name = Mark90
     email = mark_moes@live.nl
-    signingkey = 31043C203CCBC0B986C5018093B59E2830AF66BD
+    signingkey = 3EBE4D7F2A68D1C1509804B0BB4C009762B08D6B
 [gpg]
 	program = /opt/homebrew/bin/gpg
 	format = openpgp
