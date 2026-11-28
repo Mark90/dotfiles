@@ -1,7 +1,7 @@
 [user]
     name = Mark Moes
     email = mark.moes@surf.nl
-    signingkey = F43C6E5A87FE52879675BB3BB7E76763C7611F05
+    signingkey = D69C0990FB06CCA47C504C825FB38F91A69ABF6A
 [gpg]
 	program = /opt/homebrew/bin/gpg
 	format = openpgp
